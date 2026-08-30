@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kraven's Gate Heist — Registration</title>
+<style>
+:root{--red:#8f1016;--orange:#f36b21;--gold:#ffb13b;--cream:#fff1d6;--ink:#160b09}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--cream);background:
+radial-gradient(circle at 80% 10%,rgba(255,177,59,.28),transparent 25%),
+linear-gradient(135deg,#260708 0%,#8f1016 43%,#e94d18 75%,#35100b 100%);min-height:100vh;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.22;background:
+repeating-linear-gradient(125deg,transparent 0 42px,rgba(255,255,255,.06) 43px,transparent 44px)}
+.wrap{max-width:980px;margin:auto;padding:28px 18px 50px}.hero{position:relative;min-height:360px;border:1px solid rgba(255,177,59,.45);border-radius:28px;overflow:hidden;padding:42px 42px 35px;
+background:linear-gradient(120deg,rgba(25,5,5,.92),rgba(96,8,13,.76) 48%,rgba(238,77,22,.48));box-shadow:0 30px 80px rgba(0,0,0,.45)}
+.hero:after{content:"";position:absolute;width:300px;height:300px;right:-100px;top:-110px;border:2px solid rgba(255,177,59,.25);border-radius:50%;box-shadow:0 0 0 30px rgba(255,177,59,.06),0 0 0 62px rgba(255,177,59,.04)}
+.badge{display:inline-block;padding:7px 12px;border:1px solid rgba(255,177,59,.6);border-radius:999px;color:var(--gold);font-size:12px;letter-spacing:2px;font-weight:700}
+h1{font-size:clamp(42px,8vw,78px);line-height:.9;margin:24px 0 12px;text-transform:uppercase;letter-spacing:-2px;text-shadow:5px 5px 0 rgba(0,0,0,.3)}
+.tag{font-size:18px;max-width:650px;color:#ffe0b3}.gate{margin-top:28px;display:inline-flex;align-items:center;gap:10px;background:linear-gradient(90deg,var(--orange),var(--gold));color:#210b06;border:0;border-radius:12px;padding:15px 22px;font-weight:900;cursor:pointer;box-shadow:0 12px 30px rgba(243,107,33,.25)}
+.section{margin-top:24px;background:rgba(18,7,7,.82);border:1px solid rgba(255,177,59,.3);border-radius:22px;padding:28px;backdrop-filter:blur(10px)}
+.section h2{margin:0 0 18px;color:var(--gold);font-size:20px;letter-spacing:1px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.full{grid-column:1/-1}label{display:block;font-size:13px;font-weight:800;color:#ffd9aa;margin-bottom:7px}input,select{width:100%;padding:13px 14px;border-radius:11px;border:1px solid rgba(255,177,59,.35);background:#1d0c0b;color:#fff1d6;outline:none}input:focus,select:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(255,177,59,.12)}
+.member{padding:16px;border:1px solid rgba(255,177,59,.18);border-radius:15px;background:rgba(255,255,255,.025)}.member h3{margin:0 0 12px;font-size:14px;color:#fff}
+.check{display:flex;gap:10px;align-items:flex-start;margin:18px 0;color:#eacaa2;font-size:13px}.check input{width:auto;margin-top:2px}.submit{width:100%;padding:16px;border:0;border-radius:13px;background:linear-gradient(90deg,#d92e18,#ff9a2e);color:#1c0905;font-size:16px;font-weight:900;cursor:pointer}.note{font-size:12px;color:#c9a889;margin-top:12px;text-align:center}
+.success{display:none;text-align:center;padding:45px 20px}.success.show{display:block}.form.hidden{display:none}.id{font-size:42px;color:var(--gold);font-weight:900;letter-spacing:2px;margin:14px}.mini{color:#dcb991;font-size:14px}
+@media(max-width:700px){.grid{grid-template-columns:1fr}.hero{padding:30px 24px;min-height:330px}.section{padding:20px}.full{grid-column:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<section class="hero">
+  <div class="badge">SPIDER-VERSE TECH HEIST • SYMPOSIUM</div>
+  <h1>KRAVEN'S<br>GATE HEIST</h1>
+  <div class="tag">Hunt the clues. Crack the gates. Claim the treasure.</div>
+  <button class="gate" onclick="document.getElementById('registration').scrollIntoView({behavior:'smooth'})">ENTER THE REGISTRATION →</button>
+</section>
+
+<section class="section form" id="registration">
+  <h2>🔐 REGISTRATION GATE</h2>
+  <form id="regForm">
+    <div class="grid">
+      <div><label>TEAM NAME *</label><input required name="teamName" placeholder="Enter your team name"></div>
+      <div><label>COLLEGE / INSTITUTION *</label><input required name="college" placeholder="College name"></div>
+      <div><label>DEPARTMENT *</label><select required name="dept"><option value="">Select department</option><option>ECE</option><option>CSE</option><option>IT</option><option>EEE</option><option>Mechanical</option><option>Other</option></select></div>
+      <div><label>YEAR *</label><select required name="year"><option value="">Select year</option><option>2nd Year</option><option>3rd Year</option></select></div>
+    </div>
+
+    <h2 style="margin-top:30px">👑 TEAM LEADER</h2>
+    <div class="grid">
+      <div><label>FULL NAME *</label><input required name="leaderName"></div>
+      <div><label>COLLEGE ID / REGISTER NO. *</label><input required name="leaderId"></div>
+      <div><label>EMAIL *</label><input required type="email" name="leaderEmail"></div>
+      <div><label>MOBILE NUMBER *</label><input required type="tel" name="leaderPhone"></div>
+    </div>
+
+    <h2 style="margin-top:30px">👥 TEAM MEMBERS</h2>
+    <div class="grid">
+      <div class="member"><h3>Member 2</h3><input name="m2name" placeholder="Full name"><br><br><input name="m2id" placeholder="College ID / Register No."></div>
+      <div class="member"><h3>Member 3</h3><input name="m3name" placeholder="Full name"><br><br><input name="m3id" placeholder="College ID / Register No."></div>
+      <div class="member full"><h3>Member 4</h3><input name="m4name" placeholder="Full name"><br><br><input name="m4id" placeholder="College ID / Register No."></div>
+    </div>
+
+    <label class="check"><input required type="checkbox"> <span>I confirm that the information provided is accurate and agree to follow the event rules announced by the organizers.</span></label>
+    <button class="submit" type="submit">SUBMIT REGISTRATION • ENTER THE HEIST</button>
+    <div class="note">Your Team ID will be generated after submission.</div>
+  </form>
+</section>
+
+<section class="section success" id="success">
+  <div style="font-size:52px">🔓</div>
+  <h2>REGISTRATION COMPLETE</h2>
+  <div class="mini">Welcome to Kraven's Gate Heist.</div>
+  <div class="id" id="teamId">KGH-0000</div>
+  <div class="mini">Save this Team ID. You will use it to enter the event.</div>
+</section>
+</div>
+<script>
+function makeId(){return "KGH-"+Math.floor(1000+Math.random()*9000)}
+document.getElementById("regForm").addEventListener("submit",function(e){
+ e.preventDefault();
+ const id=makeId();
+ const data=Object.fromEntries(new FormData(this).entries());
+ localStorage.setItem("kgh_demo_registration",JSON.stringify({...data,teamId:id,registeredAt:new Date().toISOString()}));
+ document.getElementById("teamId").textContent=id;
+ this.parentElement.classList.add("hidden");
+ document.getElementById("success").classList.add("show");
+ window.scrollTo({top:document.getElementById("success").offsetTop-20,behavior:"smooth"});
+});
+</script>
+</body>
+</html>
